@@ -1,0 +1,38 @@
+# Core LLM & Embedding
+transformers
+sentence-transformers
+faiss-cpu
+
+# PDF/Text parsing
+PyMuPDF
+python-docx
+
+# Multimodal AI
+Pillow
+torch
+torchaudio
+opencv-python
+numpy
+matplotlib
+
+# Whisper (audio transcription)
+whisper
+
+# OCR (Image to text, optional)
+pytesseract
+
+# TTS (optional)
+gTTS
+
+# Keyword Extraction
+keybert
+
+# Utility
+scikit-learn
+tqdm
+beautifulsoup4
+requests
+
+# For FastAPI (optional future API)
+fastapi
+uvicorn
